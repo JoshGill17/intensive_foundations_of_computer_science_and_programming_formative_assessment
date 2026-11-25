@@ -1,0 +1,14 @@
+{
+    "distance": {
+        "base_unit": "metres",
+        "units": {
+            "metres": 1,
+            "kilometres": 1e3,
+            "centimetres": 1e-2,
+            "millimetres": 1e-3,
+            "micrometres": 1e-6,
+            "nanometres": 1e-9,
+            "picometres": 1e-12
+        }
+    }
+}
