@@ -6,3 +6,7 @@ The following files are required for your submission:
 1.	A PDF of your Python code and a PDF of your documentation (that can be one PDF or several). Do not ZIP PDFs.
 2. A link to your GitHub repository (it can be a dedicated TXT or PDF file). If the repository is private, you must give the lecturer access; if it is public, you must check that the link works.
 3. Your Python code either as individual .PY files or as a ZIP folder (for our future audits, in case your repository gets deleted).
+
+Docstring comments are written in the Google style.
+
+I also used Ruff for consistent formatting and linting

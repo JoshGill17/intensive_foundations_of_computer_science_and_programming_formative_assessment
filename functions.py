@@ -5,15 +5,19 @@ def distance_conversion(source_unit: str,
                         ):
     """
     This function takes an input - miles, and returns an output - kilometres
-    Inputs:
-    source_unit:  a unit of measurement - for instance km, miles, cm
-    target_unit: the desired conversion unit
-    value:  the value to be converted
+    
+    Args:
+        source_unit:  a unit of measurement - for instance km, miles, cm
+        target_unit: the desired conversion unit
+        value:  the value to be converted
 
 
-    Outputs:
+    Returns:
     output: the converted value
     unit: the unit of measurement for the output
+
+    Raises:
+    
     """
     if value == 0:
         raise ValueError("You have provided an invalid value to convert, please use a valid number")
