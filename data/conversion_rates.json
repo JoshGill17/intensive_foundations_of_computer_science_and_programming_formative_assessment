@@ -8,7 +8,19 @@
             "millimetres": 1e-3,
             "micrometres": 1e-6,
             "nanometres": 1e-9,
-            "picometres": 1e-12
+            "picometres": 1e-12,
+            "yard": 9.144e-1,
+            "miles": 1.609344e3
+        }
+    },
+    "time": {
+        "base_unit": "seconds",
+        "units": {
+            "seconds": 1,
+            "minutes": 6e1,
+            "hours":3.6e3,
+            "days": 8.64e4,
+            "weeks": 6.048e5
         }
     }
 }

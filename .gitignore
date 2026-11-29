@@ -1,5 +1,7 @@
-venv/
+.venv-clean/
 __pycache__/
 *.pyc
 .env
 .DS_Store
+#TODO - Remove this line and the practise file when done with the project
+practise_conversion_function_file.py
