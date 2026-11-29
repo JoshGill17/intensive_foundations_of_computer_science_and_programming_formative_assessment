@@ -1,3 +1,19 @@
+# Intensive Foundations of Computer Science and Programming Summative Assessment
+## Interactive Python Conversion Quiz
+A GUI-based Python quiz application developed for my Summative Assessment
+
+### Features
+- Modular code organised into functions
+- Multiple-choice quiz questions
+- A difficulty curve based on successive answers
+- Score tracking
+- Clear feedback at the end of the quiz
+- Consistent formatting and linting with Ruff
+- Google-stye docstring comments
+
+### Requirements
+
+
 # Assessment Task
 You must create a Python quiz program that uses functions and modular code. The quiz is expected to be a simple Python application that runs in the terminal, but you may create a graphical user interface if you prefer. The quiz can be basic, such as random times-table questions, or more advanced, such as unit-conversion questions. Your code must be uploaded to GitHub and include a README with user documentation (how to use the app) and technical documentation (how the code works and how to run it).
 
