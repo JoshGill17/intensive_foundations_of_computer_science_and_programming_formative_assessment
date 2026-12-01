@@ -12,7 +12,7 @@ A GUI-based Python quiz application developed for my Summative Assessment
 - Google-stye docstring comments
 
 ### Requirements
-
+-  Python 3.14 or later (Python 3.14.8 was used to develop and test this application)
 
 # Assessment Task
 You must create a Python quiz program that uses functions and modular code. The quiz is expected to be a simple Python application that runs in the terminal, but you may create a graphical user interface if you prefer. The quiz can be basic, such as random times-table questions, or more advanced, such as unit-conversion questions. Your code must be uploaded to GitHub and include a README with user documentation (how to use the app) and technical documentation (how the code works and how to run it).
