@@ -9,8 +9,10 @@
             "micrometres": 1e-6,
             "nanometres": 1e-9,
             "picometres": 1e-12,
-            "yard": 9.144e-1,
-            "miles": 1.609344e3
+            "yards": 9.144e-1,
+            "miles": 1.609344e3,
+            "inches": 2.54e-2,
+            "feet": 0.3048e0
         }
     },
     "time": {
