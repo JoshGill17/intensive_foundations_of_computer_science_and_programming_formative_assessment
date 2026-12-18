@@ -1,5 +1,5 @@
 {
-    "distance": {
+    "distance - metric": {
         "base_unit": "metres",
         "units": {
             "metres": 1,
@@ -8,11 +8,16 @@
             "millimetres": 1e-3,
             "micrometres": 1e-6,
             "nanometres": 1e-9,
-            "picometres": 1e-12,
-            "yards": 9.144e-1,
-            "miles": 1.609344e3,
-            "inches": 2.54e-2,
-            "feet": 0.3048e0
+            "picometres": 1e-12
+        }
+    },
+    "distance - imperial": {
+        "base_unit": "miles",
+        "units": {
+            "miles": 1,
+            "yards": 5.681818181818182e-4,
+            "feet": 1.893939393939394e-4,
+            "inches": 1.578282828282828e-5
         }
     },
     "time": {
@@ -20,7 +25,7 @@
         "units": {
             "seconds": 1,
             "minutes": 6e1,
-            "hours":3.6e3,
+            "hours": 3.6e3,
             "days": 8.64e4,
             "weeks": 6.048e5
         }
