@@ -1,6 +1,7 @@
 # Intensive Foundations of Computer Science and Programming Formative Assessment
-## Interactive Python Conversion Quiz
-A GUI-based Python quiz application developed for my Formative Assessment
+
+## 🎓 About the Project
+This project is part of my Intensive Foundations of Computer Science and Programming module for my level 6 Data Science apprenticeship, it is my summative assessment. The project is a GUI-based Python quiz application focussing on calculating the conversions between different units of measurement. The project uses functions and is comprised of modular code.
 
 ### Features
 - Modular code organised into functions
